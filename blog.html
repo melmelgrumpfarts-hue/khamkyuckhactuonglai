@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Thư viện bài viết, hình ảnh, nghiên cứu và tư liệu truyền thông của dự án Hải Mộc Giao Duyên."
+    />
+    <title>Blog & Tài nguyên | Hải Mộc Giao Duyên</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="blog-page show-editor-notes">
+    <a class="skip-link" href="#main-content">Bỏ qua menu</a>
+
+    <header class="main-header blog-header" id="site-header">
+      <div class="logo">
+        <a href="index.html" class="logo-wrapper" aria-label="Về trang chủ">
+          <span class="logo-icon" aria-hidden="true"></span>
+          <span class="logo-text">Hoàng Hoa Lỷ</span>
+        </a>
+      </div>
+
+      <button
+        class="blog-nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Mở menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navigation blog-navigation" id="primary-navigation" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="story.html">Câu chuyện</a></li>
+          <li><a href="product.html">Sản phẩm</a></li>
+          <li><a href="blog.html" class="active" aria-current="page">Blog / Tài nguyên</a></li>
+          <li><a href="media.html">Film & Media</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- TODO: Thay blog-hero.jpg bằng ảnh hero thật của trang tài nguyên. -->
+      <section class="hero-section blog-hero" aria-labelledby="blog-hero-title">
+        <div class="hero-bg-wrapper" aria-hidden="true">
+          <img
+            src="assets/images/blog-hero.jpg"
+            alt=""
+            onerror="this.classList.add('image-missing')"
+          />
+        </div>
+        <div class="blog-hero-orbit blog-hero-orbit-one" aria-hidden="true"></div>
+        <div class="blog-hero-orbit blog-hero-orbit-two" aria-hidden="true"></div>
+
+        <div class="hero-content blog-hero-content">
+          <span class="blog-eyebrow fade-in-text">BLOG / TÀI NGUYÊN</span>
+          <h1 id="blog-hero-title" class="fade-in-text">Thư viện Giao Duyên</h1>
+          <p class="tagline fade-in-text">
+            Nơi lưu giữ bài viết, hình ảnh, nghiên cứu và tài nguyên của dự án
+          </p>
+          <a class="blog-scroll-link fade-in-text" href="#resource-library">
+            Khám phá thư viện
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      
+
+      <section class="resources-section container" id="resource-library" aria-labelledby="resource-library-title">
+        <div class="library-heading scroll-reveal">
+          <div>
+            <span class="section-kicker">Kho tài nguyên</span>
+            <h2 id="resource-library-title">Khám phá theo nhóm nội dung</h2>
+          </div>
+          <p id="filter-status" class="filter-status" aria-live="polite">Đang hiển thị tất cả tài nguyên</p>
+        </div>
+
+        <div class="filter-shell scroll-reveal">
+          <div class="filter-group" role="group" aria-label="Lọc tài nguyên">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+            <button class="filter-btn" type="button" data-filter="bai-viet" aria-pressed="false">Bài viết</button>
+            <button class="filter-btn" type="button" data-filter="hinh-anh" aria-pressed="false">Hình ảnh</button>
+            <button class="filter-btn" type="button" data-filter="nghien-cuu" aria-pressed="false">Nghiên cứu</button>
+            <button class="filter-btn" type="button" data-filter="bao-chi" aria-pressed="false">Báo chí</button>
+          </div>
+        </div>
+
+        <div class="resource-grid" id="resource-grid">
+          <article class="resource-card resource-card-featured scroll-reveal" data-category="bai-viet">
+            <a class="resource-card-link" href="#article-artist" aria-label="Đi tới bài viết về nghệ nhân hoặc doanh nghiệp">
+              <div class="resource-visual resource-visual-artist" aria-hidden="true">
+                <span class="resource-index">01</span>
+                <svg viewBox="0 0 120 120" role="img">
+                  <path d="M34 84c10-18 9-32 3-48 17 7 26 19 27 36 7-16 17-27 31-33-1 22-10 38-29 49" />
+                  <path d="M26 91c23-7 45-6 68 2" />
+                </svg>
+              </div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="card-tag">Bài viết dự án</span>
+                  <span class="content-status">Cần hoàn thiện</span>
+                </div>
+                <div class="card-content">
+  <div class="card-meta">
+    <span class="card-tag">Bài viết dự án</span>
+    <span class="content-status">Đã có bài viết</span>
+  </div>
+
+  <h3>Hành trình gìn giữ khảm trai Đồng Kỵ của Hoàng Hoa Lỷ</h3>
+
+  <p>
+    Gần bốn thập kỷ gìn giữ kỹ nghệ Đồng Kỵ và hành trình đưa
+    nghệ thuật khảm trai đến gần hơn với đời sống đương đại.
+  </p>
+
+  <span class="read-more">
+    Đọc bài viết <span aria-hidden="true">↗</span>
+  </span>
+</div>
+                <p>
+                  Bài viết về người giữ nghề, điều dự án học được và cách sản phẩm mới tiếp nối kỹ thuật truyền thống
+                </p>
+                <span class="read-more">Mở khung bài viết <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="resource-card resource-card-featured scroll-reveal" data-category="bai-viet">
+            <a class="resource-card-link" href="#article-audience" aria-label="Đi tới bài viết về phản ứng khách hàng">
+              <div class="resource-visual resource-visual-audience" aria-hidden="true">
+                <span class="resource-index">02</span>
+                <svg viewBox="0 0 120 120" role="img">
+                  <path d="M28 45c0-10 8-18 18-18s18 8 18 18-8 18-18 18-18-8-18-18Z" />
+                  <path d="M57 87c-6-12-17-18-31-18-8 0-14 2-20 6" />
+                  <path d="M72 39h32v25H88l-9 8v-8h-7Z" />
+                </svg>
+              </div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="card-tag">Bài viết dự án</span>
+                  <span class="content-status">Cần dữ liệu thật</span>
+                </div>
+                <div class="card-content">
+  <div class="card-meta">
+    <span class="card-tag">Bài viết dự án</span>
+    <span class="content-status">Đã có phản hồi</span>
+  </div>
+
+  <h3>Khi di sản nằm gọn trong lòng bàn tay</h3>
+
+  <p>
+    Cảm nhận của du khách quốc tế trước những sản phẩm khảm trai
+    nhỏ gọn và khả năng khơi gợi sự tò mò về làng nghề Việt Nam.
+  </p>
+
+  <span class="read-more">
+    Đọc bài viết <span aria-hidden="true">↗</span>
+  </span>
+</div>
+                <p>
+                  Cảm nhận, mức độ gần gũi với khảm trai và các trích dẫn thật từ khảo sát hoặc phỏng vấn.
+                </p>
+                <span class="read-more">Mở khung bài viết <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="resource-card scroll-reveal" data-category="hinh-anh">
+            <a class="resource-card-link" href="#image-library" aria-label="Đi tới thư viện hình ảnh">
+              <div class="resource-visual resource-visual-image" aria-hidden="true">
+                <span class="resource-index">03</span>
+                <svg viewBox="0 0 120 120" role="img">
+                  <rect x="21" y="27" width="78" height="66" rx="5" />
+                  <circle cx="43" cy="49" r="8" />
+                  <path d="m25 86 23-23 14 13 12-11 21 21" />
+                </svg>
+              </div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="card-tag">Hình ảnh</span>
+                  <span class="content-status">5 nhóm ảnh</span>
+                </div>
+                <h3>Tài nguyên hình ảnh</h3>
+                <p>Ảnh sản phẩm, nghệ nhân, hậu trường, chất liệu và đội ngũ được gom theo từng thư mục sử dụng.</p>
+                <span class="read-more">Xem thư viện <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="resource-card scroll-reveal" data-category="nghien-cuu">
+            <a class="resource-card-link" href="#research-library" aria-label="Đi tới thư viện nghiên cứu">
+              <div class="resource-visual resource-visual-research" aria-hidden="true">
+                <span class="resource-index">04</span>
+                <svg viewBox="0 0 120 120" role="img">
+                  <path d="M28 22h50l14 14v62H28Z" />
+                  <path d="M78 22v18h14M42 55h36M42 68h36M42 81h23" />
+                </svg>
+              </div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="card-tag">Nghiên cứu</span>
+                  <span class="content-status">Cần gắn nguồn</span>
+                </div>
+                <h3>Tài nguyên nghiên cứu</h3>
+                <p>Kho link về khảm trai, làng nghề, thủ công mỹ nghệ, du lịch văn hoá và quà tặng lưu niệm.</p>
+                <span class="read-more">Mở danh mục nguồn <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="resource-card scroll-reveal" data-category="nghien-cuu">
+            <a class="resource-card-link" href="#infographic-library" aria-label="Đi tới khu vực infographic">
+              <div class="resource-visual resource-visual-infographic" aria-hidden="true">
+                <span class="resource-index">05</span>
+                <svg viewBox="0 0 120 120" role="img">
+                  <path d="M25 94h72M34 85V58h13v27M55 85V37h13v48M76 85V50h13v35" />
+                  <path d="m31 43 21-14 17 7 22-17" />
+                </svg>
+              </div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="card-tag">Nghiên cứu</span>
+                  <span class="content-status">Chưa có file</span>
+                </div>
+                <h3>Infographic & số liệu</h3>
+                <p>Khu vực dành cho infographic, biểu đồ và file tải xuống khi team hoàn thiện dữ liệu.</p>
+                <span class="read-more">Xem khu vực file <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="resource-card scroll-reveal" data-category="bao-chi">
+            <a class="resource-card-link" href="#press-library" aria-label="Đi tới báo chí và truyền thông">
+              <div class="resource-visual resource-visual-press" aria-hidden="true">
+                <span class="resource-index">06</span>
+                <svg viewBox="0 0 120 120" role="img">
+                  <path d="M24 30h72v61H24Z" />
+                  <path d="M35 43h29v21H35ZM72 43h13M72 53h13M35 73h50M35 82h38" />
+                </svg>
+              </div>
+              <div class="card-content">
+                <div class="card-meta">
+                  <span class="card-tag">Báo chí</span>
+                  <span class="content-status">Cần gắn link</span>
+                </div>
+                <h3>Báo chí / truyền thông</h3>
+                <p>Tập hợp bài báo, social post, video và bộ hashtag để teammate chia sẻ đúng nguồn.</p>
+                <span class="read-more">Mở media hub <span aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <p class="empty-filter-message" id="empty-filter-message" hidden>Chưa có tài nguyên thuộc nhóm này.</p>
+      </section>
+
+<section
+  class="resource-detail-section article-detail-section"
+  id="article-artist"
+  aria-labelledby="article-artist-title"
+>
+  <div class="container resource-detail-grid">
+    <aside class="detail-sidebar scroll-reveal">
+      <span class="detail-number">01</span>
+      <span class="section-kicker">Bài viết dự án</span>
+      <p class="detail-reading">
+        Hoàng Hoa Lỷ và hành trình gìn giữ nghệ thuật khảm trai Đồng Kỵ
+      </p>
+    </aside>
+
+    <article class="detail-main scroll-reveal">
+      <div class="detail-heading-row">
+        <div>
+          <h2 id="article-artist-title" class="split-article-title">
+  <span class="article-title-main">
+    Hải Mộc Giao Duyên:
+  </span>
+
+  <span class="article-title-sub">
+    Hành trình gìn giữ nghệ thuật khảm trai Đồng Kỵ của Hoàng Hoa Lỷ
+  </span>
+</h2>
+        </div>
+
+        <span class="detail-status detail-status-complete">Bài viết</span>
+      </div>
+
+      <p class="detail-lead">
+        Từ những thớ gỗ của đại ngàn và ánh xà cừ của biển cả,
+        Hoàng Hoa Lỷ gìn giữ tinh hoa khảm trai Đồng Kỵ qua gần
+        bốn thập kỷ chế tác, đưa những giá trị thủ công Việt Nam
+        tiếp tục hiện diện trong nhịp sống đương đại và trên hành
+        trình vươn ra thế giới.
+      </p>
+
+      <div class="article-prose">
+        <section class="article-section">
+          <h3>
+            Từ làng nghề trăm năm đến hành trình đổi mới của Hoàng Hoa Lỷ
+          </h3>
+
+          <p>
+            Giữa vùng đất Kinh Bắc, Đồng Kỵ đã lưu giữ nghề gỗ mỹ nghệ
+            qua hàng trăm năm lịch sử. Được thành lập từ năm 1986,
+            Hoàng Hoa Lỷ là một trong những doanh nghiệp tiên phong đưa
+            gỗ mỹ nghệ Đồng Kỵ tiếp cận thị trường quốc tế, tiếp nối
+            kỹ nghệ truyền thống bằng những hướng đi phù hợp với đời
+            sống hôm nay.
+          </p>
+
+          <p>
+            Những bộ sập gụ, tủ chè hay nội thất gỗ quy mô lớn vẫn là
+            minh chứng cho trình độ chế tác và sự tinh xảo của người
+            thợ Đồng Kỵ. Song song với đó, những bức tranh khảm trai
+            với kích thước nhỏ gọn đang mở ra một cách tiếp cận mới,
+            để nghệ thuật truyền thống có thể hiện diện gần hơn với
+            thế hệ trẻ và những người yêu văn hóa Việt trên khắp thế giới.
+          </p>
+
+          <figure class="article-figure">
+            <img
+              src="assets/images/blog/article-1-workshop.png"
+              alt="Không gian xưởng Hoàng Hoa Lỷ với các sản phẩm nội thất gỗ"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Không gian xưởng Hoàng Hoa Lỷ với các sản phẩm nội thất
+              gỗ quy mô lớn.
+            </figcaption>
+          </figure>
+
+          <p>
+            Một bức tranh khảm nhỏ có thể nằm gọn trong hành lý của một
+            người lữ khách, nhưng phía sau đó là hàng chục công đoạn
+            chế tác, là sự kiên nhẫn của người nghệ nhân và câu chuyện
+            văn hóa được gửi gắm qua từng hình ảnh hoa sen, làng quê
+            hay những biểu tượng quen thuộc của Việt Nam.
+          </p>
+
+          <figure class="article-figure">
+            <img
+              src="assets/images/blog/article-1-artisan.png"
+              alt="Nghệ nhân Hoàng Hoa Lỷ thực hiện công đoạn chế tác"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Nghệ nhân Hoàng Hoa Lỷ kiên trì với từng công đoạn để
+              hoàn thiện sản phẩm.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h3>
+            Hải Mộc Giao Duyên - Cuộc gặp gỡ của rừng và biển
+            trong từng tác phẩm
+          </h3>
+
+          <p>
+            Nghệ thuật khảm trai là nơi hai miền thiên nhiên gặp nhau:
+            gỗ từ đại ngàn và xà cừ từ biển cả. Qua bàn tay của người
+            nghệ nhân Đồng Kỵ, những mảnh xà cừ được mài, sẻ, cắt và
+            ghép vào từng thớ gỗ, tạo nên những tác phẩm mang chiều
+            sâu của chất liệu và dấu ấn của thời gian.
+          </p>
+
+          <figure class="article-figure">
+            <img
+              src="assets/images/blog/article-1-shell.png"
+              alt="Những mảnh xà cừ phản chiếu ánh sáng"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Cận cảnh những mảnh xà cừ phản chiếu ánh sáng.
+            </figcaption>
+          </figure>
+
+          <p>
+            Đằng sau vẻ đẹp óng ánh của một bức tranh khảm là quá trình
+            chế tác đòi hỏi nhiều năm học nghề. Những chi tiết nhỏ nhất
+            đều cần sự cảm nhận của đôi mắt, sự khéo léo của đôi tay
+            và kinh nghiệm được tích lũy qua thời gian – điều mà máy
+            móc khó có thể thay thế hoàn toàn.
+          </p>
+
+          <figure class="article-figure">
+            <img
+              src="assets/images/blog/article-1-inlay.png"
+              alt="Đôi tay nghệ nhân khảm từng mảnh xà cừ lên mặt gỗ"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Cận cảnh đôi tay nghệ nhân khảm từng mảnh xà cừ lên mặt gỗ.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h3>Đưa một phần văn hóa Việt đi xa hơn</h3>
+
+          <p>
+            Từ Lào, Thái Lan, Campuchia, Trung Quốc đến Pháp, các sản
+            phẩm của Hoàng Hoa Lỷ đã có mặt tại nhiều quốc gia, mang
+            theo câu chuyện về một làng nghề hàng trăm năm tuổi.
+          </p>
+
+          <p>
+            Giá trị của một tác phẩm không nằm ở kích thước của nó.
+            Dù là một bộ nội thất lớn hay một bức tranh khảm nhỏ,
+            mỗi sản phẩm đều chứa đựng cùng một sự công phu, tỉ mỉ
+            và tâm huyết của người nghệ nhân.
+          </p>
+
+          <p class="article-closing">
+            Với Hoàng Hoa Lỷ, mỗi tác phẩm được trao đến tay khách hàng
+            cũng là một hành trình tiếp nối, để tinh hoa khảm trai
+            Đồng Kỵ được gìn giữ qua nhiều thế hệ và tiếp tục hiện diện
+            trong những không gian sống trên khắp thế giới.
+          </p>
+
+          </p>
+        </section>
+      </div>
+
+      <div class="source-callout">
+        <div>
+          <span class="source-callout-label">Nguồn và tư liệu</span>
+
+          </p>
+
+          <p>Nguồn tham khảo của bài viết sẽ được cập nhật tại đây.</p>
+        </div>
+
+        <span class="resource-action is-disabled" aria-disabled="true">
+          Chưa gắn nguồn
+        </span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section
+  class="resource-detail-section article-detail-section resource-detail-alt"
+  id="article-audience"
+  aria-labelledby="article-audience-title"
+>
+  <div class="container resource-detail-grid">
+    <aside class="detail-sidebar scroll-reveal">
+      <span class="detail-number">02</span>
+      <span class="section-kicker">Bài viết dự án</span>
+
+      <p class="detail-reading">
+        Cảm nhận của du khách quốc tế về sản phẩm khảm trai nhỏ gọn
+      </p>
+    </aside>
+
+    <article class="detail-main scroll-reveal">
+      <div class="detail-heading-row">
+        <div>
+          </span>
+
+          <h2 id="article-audience-title" class="split-article-title">
+  <span class="article-title-main">
+    Khi Di Sản Nằm Gọn Trong Lòng Bàn Tay:
+  </span>
+
+  <span class="article-title-sub">
+    Khảm Trai Việt Lan Tỏa Giá Trị Văn Hóa Đến Du Khách Quốc Tế
+  </span>
+</h2>
+        </div>
+
+        <span class="detail-status detail-status-complete">Bài viết</span>
+      </div>
+
+      <p class="detail-lead">
+        Không cần đến những bộ sập gụ tủ chè đồ sộ hay không gian
+        trưng bày khổng lồ, nghệ thuật khảm trai Việt Nam đang tìm ra
+        những hướng đi mới để len lỏi vào đời sống. Thông qua những
+        vật phẩm tinh xảo, nhỏ gọn như trâm cài tóc, hộp trang sức hay
+        những bức tranh khảm mini, tinh hoa của đại ngàn và biển cả
+        đang trở thành những “đại sứ văn hóa” thầm lặng, chinh phục
+        trái tim của du khách quốc tế.
+      </p>
+
+      <div class="article-prose">
+        <section class="article-section">
+          <h3>Kinh ngạc trước nghệ thuật “tiểu vi”</h3>
+
+          <p>
+            Trong mắt nhiều du khách phương Tây, nơi quen thuộc với
+            những sản phẩm công nghiệp được sản xuất hàng loạt,
+            nghệ thuật khảm trai Việt Nam mang đến một cú sốc thị giác
+            đầy thú vị. Cảm nhận đầu tiên của họ không chỉ là sự trầm
+            trồ trước khả năng phản quang ngũ sắc rực rỡ của xà cừ,
+            mà còn là sự thán phục trước kỹ nghệ chế tác thu nhỏ.
+          </p>
+
+          <p>
+            Việc cưa lọng những mảnh vỏ trai mỏng manh và cẩn tút chúng
+            vào từng thớ gỗ mun, gỗ trắc trên một diện tích chỉ bằng
+            lòng bàn tay đòi hỏi một sự nhẫn nại phi thường. Khách quốc
+            tế nhìn nhận những chiếc kẹp sách, hộp đựng trà hay mặt dây
+            chuyền không đơn thuần là đồ lưu niệm, mà là những tác phẩm
+            nghệ thuật độc bản mang sinh mệnh.
+          </p>
+        </section>
+
+        <section class="article-section">
+          <h3>Gỡ bỏ khoảng cách, mang di sản vào đời sống đương đại</h3>
+
+          <p>
+            Một rào cản lớn của các di sản thủ công truyền thống là
+            tính ứng dụng. Tuy nhiên, sự chuyển mình của làng nghề
+            khảm trai sang các sản phẩm phụ kiện nhỏ gọn đã giải quyết
+            xuất sắc bài toán này.
+          </p>
+
+          <p>
+            Khảm trai không còn là thứ nghệ thuật xa hoa chỉ để chiêm
+            ngưỡng trong các lăng tẩm hay phòng khách quyền quý.
+            Nó đã trở nên vô cùng gần gũi. Sự giao thoa giữa vẻ đẹp
+            mộc mạc của mộc quý và ánh sáng lấp lánh của vỏ ốc đã
+            xóa nhòa ranh giới giữa văn hóa Á Đông cổ kính và nhịp
+            sống đô thị hiện đại.
+          </p>
+
+          <p>
+            Khảm trai đã thực sự bước ra khỏi tủ kính trưng bày để
+            đồng hành cùng hơi thở thời đại.
+          </p>
+        </section>
+
+        <section class="article-section">
+          <h3>Từ một mảnh xà cừ, khao khát tìm về cội nguồn di sản</h3>
+
+          <p>
+            Một trong những thành công lớn nhất của các sản phẩm
+            khảm trai đương đại là khả năng khơi gợi sự tò mò văn hóa.
+            Những món đồ này đóng vai trò như một điểm chạm hấp dẫn,
+            thôi thúc du khách quốc tế tìm hiểu sâu hơn về bối cảnh
+            ra đời của chúng.
+          </p>
+
+          <p>
+            Rất nhiều khách du lịch, sau khi bị mê hoặc bởi sự tinh
+            xảo của những vật dụng khảm, đã bày tỏ mong muốn được tận
+            mắt chứng kiến không gian làm nghề. Họ tò mò về âm thanh
+            của những lưỡi cưa lọng, về lớp bụi gỗ, bụi xà cừ vương
+            trên áo người thợ tại các làng nghề hàng trăm năm tuổi
+            như Đồng Kỵ hay Chuôn Ngọ.
+          </p>
+
+          <p>
+            Sản phẩm thương mại lúc này đã hoàn thành xuất sắc vai trò
+            làm đòn bẩy thúc đẩy du lịch văn hóa và du lịch trải nghiệm.
+          </p>
+
+          <figure class="article-figure">
+            <img
+              src="assets/images/blog/article-2-artisan.png"
+              alt="Nghệ nhân cưa trai và gắn xà cừ vào nền gỗ tại Đồng Kỵ"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Nghệ nhân tỉ mỉ cưa trai và gắn vào nền gỗ tại làng nghề
+              Đồng Kỵ. Ảnh: Khánh Ngọc.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h3>Tiếng nói từ những vị khách phương xa</h3>
+
+          <p>
+            Qua các cuộc khảo sát và phỏng vấn trực tiếp, những phản
+            hồi từ du khách quốc tế là minh chứng rõ nét nhất cho sức
+            hút của nghệ thuật khảm trai.
+          </p>
+
+          <div class="quote-library quote-library-two">
+            <blockquote>
+              <p>
+                “Sự kết hợp giữa nền gỗ đen và ánh sáng lấp lánh của
+                xà cừ khiến tôi thực sự ấn tượng. Tôi đã mua một chiếc
+                lược khảm để tặng mẹ. Nó không chỉ đẹp mà còn mang lại
+                cảm giác rất thực tế, rất đời thường.”
+              </p>
+
+              <cite>
+                Sarah Jenkins (Anh) — Khách du lịch tại Hà Nội
+              </cite>
+            </blockquote>
+
+            <blockquote>
+              <p>
+                “Tôi vốn rất thích những giá trị truyền thống của
+                châu Á, nhưng mang một bức tranh lớn về nước là điều
+                bất khả thi. Những bức tranh kích thước nhỏ này là
+                giải pháp hoàn hảo. Việc này làm tôi rất tò mò về
+                ngôi làng nơi những người thợ làm ra chúng, tôi hy
+                vọng có thể đến thăm vào lần tới.”
+              </p>
+
+              <cite>
+                Elena Martinez (Tây Ban Nha) — Khách du lịch tại Hà Nội
+              </cite>
+            </blockquote>
+          </div>
+
+          <figure class="article-figure">
+            <img
+              src="assets/images/blog/article-2-interview.png"
+              alt="Du khách chia sẻ cảm nghĩ về tranh khảm trai"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Du khách chia sẻ cảm nghĩ về những bức tranh khảm trai.
+              Ảnh: Ngọc Nhi.
+            </figcaption>
+          </figure>
+
+          <figure class="article-figure article-figure-portrait">
+            <img
+              src="assets/images/blog/article-2-product.png"
+              alt="Du khách trải nghiệm sản phẩm khảm trai nhỏ gọn"
+              loading="lazy"
+            />
+
+            <figcaption>
+              Du khách thích thú với những sản phẩm khảm trai nhỏ gọn.
+              Ảnh: Ngọc Nhi.
+            </figcaption>
+          </figure>
+
+          <p class="article-closing">
+            Có thể thấy, vạn giờ nhẫn nại khảm khắc của những nghệ nhân
+            Việt không hề bị lãng quên trong thế giới phẳng. Bằng cách
+            chắt lọc tinh hoa vào những tạo tác đương thời, nghệ thuật
+            khảm trai đang thầm lặng nhưng đầy kiêu hãnh vươn ra thế
+            giới, dệt nên sợi dây kết nối văn hóa bền chặt giữa Việt Nam
+            và bè bạn năm châu.
+          </p>
+        </section>
+      </div>
+    </article>
+  </div>
+</section>
+
+      <section class="resource-detail-section image-library-section" id="image-library" aria-labelledby="image-library-title">
+        <div class="container">
+          <div class="section-heading-with-note scroll-reveal">
+            <div>
+              <span class="section-kicker">Tài nguyên hình ảnh</span>
+              <h2 id="image-library-title">Hải Mộc Khoe Sắc</h2>
+            </div>
+          </div>
+
+          <div class="image-folder-grid">
+            <article class="image-folder-card scroll-reveal">
+              <div class="image-folder-placeholder"><span>01</span><strong>ẢNH SẢN PHẨM</strong></div>
+              <div class="image-folder-info"><h3>Ảnh sản phẩm</h3><p>[ĐIỀN: số lượng ảnh / quy chuẩn sử dụng]</p><span class="resource-action is-disabled">Cần gắn thư mục</span></div>
+            </article>
+            <article class="image-folder-card scroll-reveal">
+              <div class="image-folder-placeholder"><span>02</span><strong>ẢNH NGHỆ NHÂN</strong></div>
+              <div class="image-folder-info"><h3>Ảnh nghệ nhân</h3><p>[ĐIỀN: tên nhân vật / quyền sử dụng ảnh]</p><span class="resource-action is-disabled">Cần gắn thư mục</span></div>
+            </article>
+            <article class="image-folder-card scroll-reveal">
+              <div class="image-folder-placeholder"><span>03</span><strong>ẢNH HẬU TRƯỜNG</strong></div>
+              <div class="image-folder-info"><h3>Ảnh hậu trường</h3><p>[ĐIỀN: thời gian / địa điểm chụp]</p><span class="resource-action is-disabled">Cần gắn thư mục</span></div>
+            </article>
+            <article class="image-folder-card scroll-reveal">
+              <div class="image-folder-placeholder"><span>04</span><strong>ẢNH CHẤT LIỆU</strong></div>
+              <div class="image-folder-info"><h3>Ảnh chất liệu</h3><p>[ĐIỀN: loại xà cừ, gỗ và chi tiết cần chú thích]</p><span class="resource-action is-disabled">Cần gắn thư mục</span></div>
+            </article>
+            <article class="image-folder-card scroll-reveal">
+              <div class="image-folder-placeholder"><span>05</span><strong>ẢNH TEAM</strong></div>
+              <div class="image-folder-info"><h3>Ảnh team</h3><p>[ĐIỀN: tên thành viên / credit ảnh]</p><span class="resource-action is-disabled">Cần gắn thư mục</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="resource-detail-section research-library-section resource-detail-alt" id="research-library" aria-labelledby="research-library-title">
+        <div class="container">
+          <div class="section-heading-with-note scroll-reveal">
+            <div>
+              <span class="section-kicker">Tài nguyên nghiên cứu</span>
+              <h2 id="research-library-title">Nguồn tham khảo</h2>
+            </div>
+          </div>
+
+          <div class="research-list">
+            <article class="research-row scroll-reveal">
+              <span class="research-type">Khảm trai</span>
+              <div><h3>[TÊN NGUỒN 01]</h3><p>[Mô tả ngắn: nguồn này giúp chứng minh điều gì?]</p></div>
+              <div class="research-meta"><span>[NĂM]</span><span>[ĐƠN VỊ]</span></div>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+            <article class="research-row scroll-reveal">
+              <span class="research-type">Làng nghề</span>
+              <div><h3>[TÊN NGUỒN 02]</h3><p>[Mô tả ngắn: số liệu hoặc thông tin chính nào được sử dụng?]</p></div>
+              <div class="research-meta"><span>[NĂM]</span><span>[ĐƠN VỊ]</span></div>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+            <article class="research-row scroll-reveal">
+              <span class="research-type">Thủ công mỹ nghệ</span>
+              <div><h3>[TÊN NGUỒN 03]</h3><p>[Mô tả ngắn: nguồn phục vụ phần thị trường hay bảo tồn?]</p></div>
+              <div class="research-meta"><span>[NĂM]</span><span>[ĐƠN VỊ]</span></div>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+            <article class="research-row scroll-reveal">
+              <span class="research-type">Du lịch văn hoá</span>
+              <div><h3>[TÊN NGUỒN 04]</h3><p>[Mô tả ngắn: số liệu về hành vi khách du lịch hoặc quà tặng lưu niệm.]</p></div>
+              <div class="research-meta"><span>[NĂM]</span><span>[ĐƠN VỊ]</span></div>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="resource-detail-section infographic-library-section" id="infographic-library" aria-labelledby="infographic-library-title">
+        <div class="container infographic-layout">
+          <div class="infographic-copy scroll-reveal">
+            <span class="section-kicker">Infographic & số liệu</span>
+            <h2 id="infographic-library-title">Dữ liệu có thể tải xuống</h2>
+            <p>[ĐIỀN: mô tả bộ infographic hoặc nhóm dữ liệu sẽ được public.]</p>
+            <span class="resource-action is-disabled">Chưa có file tải</span>
+          </div>
+          <div class="infographic-placeholder scroll-reveal" aria-label="Vị trí đặt infographic">
+            <span>INFOGRAPHIC</span>
+            <strong>[THÊM FILE / ẢNH PREVIEW]</strong>
+            <div class="fake-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="resource-detail-section press-library-section resource-detail-alt" id="press-library" aria-labelledby="press-library-title">
+        <div class="container">
+          <div class="section-heading-with-note scroll-reveal">
+            <div>
+              <span class="section-kicker">Báo chí / truyền thông</span>
+              <h2 id="press-library-title">Dành cho Báo chí</h2>
+            </div>
+          </div>
+
+          <div class="press-grid">
+            <article class="press-card scroll-reveal">
+              <span class="press-icon" aria-hidden="true">↗</span>
+              <span class="card-tag">Bài báo</span>
+              <h3>[TIÊU ĐỀ BÀI BÁO]</h3>
+              <p>[TÊN BÁO] · [NGÀY ĐĂNG]</p>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+            <article class="press-card scroll-reveal">
+              <span class="press-icon" aria-hidden="true">◎</span>
+              <span class="card-tag">Social post</span>
+              <h3>[TIÊU ĐỀ / NỘI DUNG POST]</h3>
+              <p>[NỀN TẢNG] · [NGÀY ĐĂNG]</p>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+            <article class="press-card scroll-reveal">
+              <span class="press-icon" aria-hidden="true">▶</span>
+              <span class="card-tag">Video</span>
+              <h3>[TIÊU ĐỀ VIDEO]</h3>
+              <p>[NỀN TẢNG] · [THỜI LƯỢNG]</p>
+              <span class="resource-action is-disabled">Cần gắn link</span>
+            </article>
+          </div>
+
+          <div class="hashtag-panel scroll-reveal">
+            <div>
+              <span class="section-kicker">Bộ hashtag khuyến nghị</span>
+              <p id="hashtag-copy-text">#HaiMocGiaoDuyen #[HASHTAG_02] #[HASHTAG_03] #[HASHTAG_04]</p>
+            </div>
+            <button class="copy-hashtag-btn" type="button" data-copy-target="hashtag-copy-text">Sao chép</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="blog-end-cta" aria-labelledby="blog-end-title">
+        <div class="container blog-end-cta-inner scroll-reveal">
+          <span class="section-kicker">Tiếp tục khám phá</span>
+          <h2 id="blog-end-title">Hải Mộc Giao Duyên</h2>
+          <div class="blog-end-actions">
+            <a class="btn btn-primary" href="story.html">Đọc câu chuyện dự án</a>
+            <a class="btn btn-secondary" href="contact.html">Liên hệ với team</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer blog-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Hải Mộc Giao Duyên</h3>
+          <p>Giao duyên giữa rừng sâu và biển cả, giữa di sản và tương lai.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Liên kết nhanh</h4>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="story.html">Câu chuyện</a></li>
+            <li><a href="product.html">Sản phẩm</a></li>
+            <li><a href="blog.html">Blog / Tài nguyên</a></li>
+            <li><a href="media.html">Film & Media</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Thông tin liên hệ</h4>
+          <p class="editor-note">ĐIỀN EMAIL VÀ SỐ ĐIỆN THOẠI THẬT</p>
+          <p>Email: [ĐIỀN EMAIL]</p>
+          <p>Điện thoại: [ĐIỀN SỐ ĐIỆN THOẠI]</p>
+          <div class="social-icons">
+            <span class="social-link-pending">Facebook</span> |
+            <span class="social-link-pending">Instagram</span> |
+            <span class="social-link-pending">TikTok</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Lên đầu trang">↑</button>
+
+    <script>
+      (() => {
+        const body = document.body;
+        const navToggle = document.querySelector('.blog-nav-toggle');
+        const navigation = document.querySelector('.blog-navigation');
+        const filterButtons = [...document.querySelectorAll('.filter-btn')];
+        const resourceCards = [...document.querySelectorAll('.resource-card')];
+        const filterStatus = document.getElementById('filter-status');
+        const emptyMessage = document.getElementById('empty-filter-message');
+        const backToTop = document.querySelector('.back-to-top');
+        const header = document.getElementById('site-header');
+
+        if (navToggle && navigation) {
+          navToggle.addEventListener('click', () => {
+            const isOpen = body.classList.toggle('blog-nav-open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+            navToggle.setAttribute('aria-label', isOpen ? 'Đóng menu' : 'Mở menu');
+          });
+
+          navigation.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+              body.classList.remove('blog-nav-open');
+              navToggle.setAttribute('aria-expanded', 'false');
+              navToggle.setAttribute('aria-label', 'Mở menu');
+            });
+          });
+        }
+
+        const categoryLabels = {
+          all: 'tất cả tài nguyên',
+          'bai-viet': 'nhóm Bài viết',
+          'hinh-anh': 'nhóm Hình ảnh',
+          'nghien-cuu': 'nhóm Nghiên cứu',
+          'bao-chi': 'nhóm Báo chí'
+        };
+
+        filterButtons.forEach((button) => {
+          button.addEventListener('click', () => {
+            const filter = button.dataset.filter;
+            let visibleCount = 0;
+
+            filterButtons.forEach((item) => {
+              const isActive = item === button;
+              item.classList.toggle('active', isActive);
+              item.setAttribute('aria-pressed', String(isActive));
+            });
+
+            resourceCards.forEach((card) => {
+              const shouldShow = filter === 'all' || card.dataset.category === filter;
+              card.hidden = !shouldShow;
+              card.classList.toggle('is-filtered-out', !shouldShow);
+              if (shouldShow) visibleCount += 1;
+            });
+
+            filterStatus.textContent = `Đang hiển thị ${categoryLabels[filter]} · ${visibleCount} mục`;
+            emptyMessage.hidden = visibleCount !== 0;
+          });
+        });
+
+        const revealElements = document.querySelectorAll('.scroll-reveal');
+        if ('IntersectionObserver' in window) {
+          const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('active');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -40px' }
+          );
+          revealElements.forEach((element) => revealObserver.observe(element));
+        } else {
+          revealElements.forEach((element) => element.classList.add('active'));
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach((link) => {
+          link.addEventListener('click', (event) => {
+            const targetId = link.getAttribute('href');
+            if (!targetId || targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if (!target) return;
+            event.preventDefault();
+            const offset = header ? header.offsetHeight + 18 : 18;
+            const top = target.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top, behavior: 'smooth' });
+          });
+        });
+
+        document.querySelectorAll('.copy-hashtag-btn').forEach((button) => {
+          button.addEventListener('click', async () => {
+            const target = document.getElementById(button.dataset.copyTarget);
+            if (!target) return;
+            const text = target.textContent.trim();
+            try {
+              await navigator.clipboard.writeText(text);
+              button.textContent = 'Đã sao chép';
+              setTimeout(() => { button.textContent = 'Sao chép'; }, 1800);
+            } catch (error) {
+              button.textContent = 'Hãy sao chép thủ công';
+            }
+          });
+        });
+
+        const updateScrollState = () => {
+          const scrolled = window.scrollY > 40;
+          header?.classList.toggle('is-scrolled', scrolled);
+          backToTop?.classList.toggle('is-visible', window.scrollY > 600);
+        };
+        window.addEventListener('scroll', updateScrollState, { passive: true });
+        updateScrollState();
+
+        backToTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      })();
+    </script>
+  </body>
+</html>

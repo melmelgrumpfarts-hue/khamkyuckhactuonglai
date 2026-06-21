@@ -1,0 +1,95 @@
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+
+  padding: 7px 10px;
+
+  border: 1px solid rgba(188, 242, 246, 0.25);
+  border-radius: 999px;
+
+  background: rgba(5, 13, 27, 0.72);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.language-switcher button {
+  appearance: none;
+
+  padding: 2px;
+
+  border: 0;
+  background: transparent;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    text-shadow 0.2s ease;
+}
+
+.language-switcher button:hover,
+.language-switcher button.active {
+  color: #bcf2f6;
+  text-shadow: 0 0 10px rgba(188, 242, 246, 0.55);
+}
+
+.language-switcher .language-divider {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.7rem;
+}
+
+/* Thu gọn nhẹ header ở màn hình laptop nhỏ */
+@media (max-width: 1200px) and (min-width: 769px) {
+  .main-header {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .navigation ul {
+    gap: 15px;
+  }
+
+  .navigation a {
+    font-size: 0.86rem;
+  }
+
+  .logo-text {
+    font-size: 1.15rem;
+  }
+}
+
+/* Mobile: nút nằm góc phải header */
+@media (max-width: 768px) {
+  .main-header {
+    position: fixed;
+  }
+
+  .main-header .logo {
+    align-self: flex-start;
+    padding-right: 85px;
+  }
+
+  .language-switcher {
+    position: absolute;
+    top: 20px;
+    right: 15px;
+
+    z-index: 1002;
+
+    padding: 7px 9px;
+  }
+
+  .language-switcher button {
+    font-size: 0.68rem;
+  }
+}
