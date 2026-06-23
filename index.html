@@ -9,7 +9,7 @@
 <link href="assets/css/style.css" rel="stylesheet"/>
 <link href="assets/css/language-switcher.css" rel="stylesheet"/>
 </head>
-<body data-i18n-title="page.title">
+<body class="home-page" data-i18n-title="page.title">
 <!-- MENU CỐ ĐỊNH TRÊN ĐẦU TRANG -->
 <header class="main-header">
 <div class="logo">
@@ -18,7 +18,18 @@
 <span class="logo-text">Hoàng Hoa Lỷ</span>
 </a>
 </div>
-<nav class="navigation">
+<button
+  class="home-nav-toggle"
+  type="button"
+  aria-label="Mở menu"
+  aria-expanded="false"
+  aria-controls="primary-navigation"
+>
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+<nav class="navigation" id="primary-navigation">
 <ul>
 <li>
 <a class="active" data-i18n="nav.home" href="index.html">
@@ -382,6 +393,52 @@
 
   applyLanguage(localStorage.getItem(STORAGE_KEY) || 'vi');
 })();
-</script><script src="assets/js/main.js"></script>
+</script>
+<script>
+(() => {
+  'use strict';
+
+  const header = document.querySelector('.home-page .main-header');
+  const toggle = document.querySelector('.home-page .home-nav-toggle');
+  const navigation = document.querySelector('.home-page #primary-navigation');
+
+  if (!header || !toggle || !navigation) return;
+
+  const setMenuState = (isOpen) => {
+    header.classList.toggle('nav-open', isOpen);
+    document.body.classList.toggle('home-menu-open', isOpen);
+    toggle.setAttribute('aria-expanded', String(isOpen));
+
+    const isEnglish = document.documentElement.lang === 'en';
+    toggle.setAttribute(
+      'aria-label',
+      isOpen
+        ? (isEnglish ? 'Close menu' : 'Đóng menu')
+        : (isEnglish ? 'Open menu' : 'Mở menu')
+    );
+  };
+
+  toggle.addEventListener('click', () => {
+    setMenuState(!header.classList.contains('nav-open'));
+  });
+
+  navigation.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => setMenuState(false));
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') setMenuState(false);
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!header.contains(event.target)) setMenuState(false);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 1100) setMenuState(false);
+  });
+})();
+</script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
