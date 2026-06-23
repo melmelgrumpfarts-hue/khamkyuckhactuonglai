@@ -5,54 +5,32 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Câu chuyện | Hải Mộc Giao Duyên</title>
 <link href="assets/css/style.css" rel="stylesheet"/>
-<link href="assets/css/language-switcher.css" rel="stylesheet"/><style>
-/* Song ngữ trang Story: chỉ bổ sung chống tràn, không thay thiết kế gốc */
+<link href="assets/css/language-switcher.css" rel="stylesheet"/>
+<style>
+/* Chỉ giữ lớp chống tràn cho tiêu đề tiếng Anh; responsive nằm trong style.css */
 html[lang="en"] .story-hero .hero-content h1.fade-in-text {
   white-space: normal !important;
   overflow-wrap: anywhere;
-  font-size: clamp(2.8rem, 4.6vw, 4.9rem) !important;
+  font-size: clamp(2.6rem, 4.6vw, 4.9rem) !important;
   line-height: 1.12 !important;
 }
 
-@media (max-width: 1200px) and (min-width: 769px) {
-  .story-page .main-header {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .story-page .navigation ul {
-    gap: 14px;
-  }
-
-  .story-page .navigation a {
-    font-size: 0.84rem;
-  }
-
-  .story-page .logo-text {
-    font-size: 1.08rem;
-  }
-}
-
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   html[lang="en"] .story-hero .hero-content h1.fade-in-text {
     font-size: clamp(2rem, 9vw, 3rem) !important;
-    white-space: normal !important;
-  }
-
-  .story-page .language-switcher {
-    align-self: flex-end;
-    position: static;
-    margin-top: -4px;
   }
 }
-</style></head>
-<body class="story-page" data-i18n-title="page.title">
+</style>
+</head>
+<body class="story-page responsive-page" data-i18n-title="page.title">
 <header class="main-header">
+<div class="logo">
 <a class="logo-wrapper" href="index.html">
 <span class="logo-icon"></span>
 <span class="logo-text">Hoàng Hoa Lỷ</span>
 </a>
-<nav class="navigation">
+</div>
+<nav aria-label="Điều hướng chính" class="navigation" id="story-navigation">
 <ul>
 <li><a data-i18n="nav.home" href="index.html">Trang chủ</a></li>
 <li><a class="active" data-i18n="nav.story" href="story.html">Câu chuyện</a></li>
@@ -62,11 +40,17 @@ html[lang="en"] .story-hero .hero-content h1.fade-in-text {
 <li><a data-i18n="nav.contact" href="contact.html">Liên hệ</a></li>
 </ul>
 </nav>
+<div class="header-actions">
 <div aria-label="Chọn ngôn ngữ" class="language-switcher" data-i18n-aria="common.language" role="group">
 <button aria-pressed="true" class="active" data-lang="vi" type="button">VI</button>
 <span aria-hidden="true" class="language-divider">/</span>
 <button aria-pressed="false" data-lang="en" type="button">EN</button>
-</div></header>
+</div>
+<button class="site-nav-toggle story-nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="story-navigation" data-nav-toggle>
+<span></span><span></span><span></span>
+</button>
+</div>
+</header>
 <section class="hero-section story-hero">
 <div class="hero-bg-wrapper">
 <img alt="Cuộc Viễn Du Của Ánh Sáng" data-i18n-alt="alt.hero" src="assets/images/story-hero.jpg"/>
@@ -90,7 +74,7 @@ html[lang="en"] .story-hero .hero-content h1.fade-in-text {
 </div>
 </section>
 <section class="chapters-section container">
-<div class="chapter-block scroll-reveal">
+<div class="chapter-block chapter-featured scroll-reveal" data-chapter="01">
 <div class="chapter-text">
 <h2 data-i18n="story.chapter1Title">Chương 1: Khi Đại Dương Gửi Lại Giọt Lệ Ngũ Sắc</h2>
 <p data-i18n-html="story.chapter1P1">
@@ -111,7 +95,7 @@ html[lang="en"] .story-hero .hero-content h1.fade-in-text {
 <img alt="Khi Đại Dương Gửi Lại Giọt Lệ Ngũ Sắc" data-i18n-alt="alt.chapter1" src="assets/images/chuong1-bien.jpg"/>
 </div>
 </div>
-<div class="chapter-block reverse scroll-reveal">
+<div class="chapter-block chapter-featured reverse scroll-reveal" data-chapter="02">
 <div class="chapter-text">
 <h2 data-i18n="story.chapter2Title">Chương 2: Những Đôi Tay Se Duyên Cho Rừng Và Biển</h2>
 <p data-i18n-html="story.chapter2P1">
@@ -134,7 +118,7 @@ html[lang="en"] .story-hero .hero-content h1.fade-in-text {
 <img alt="Chế tác thủ công Đồng Kỵ" data-i18n-alt="alt.chapter2" src="assets/images/chuong2-lang-nghe.jpg"/>
 </div>
 </div>
-<div class="chapter-block scroll-reveal">
+<div class="chapter-block chapter-featured scroll-reveal" data-chapter="03">
 <div class="chapter-text">
 <h2 data-i18n="story.chapter3Title">Chương 3: Tháo Gỡ Sức Nặng, Thu Nhỏ Di Sản</h2>
 <p data-i18n-html="story.chapter3P1">
@@ -184,7 +168,7 @@ html[lang="en"] .story-hero .hero-content h1.fade-in-text {
 <span class="journey-kicker" data-i18n="story.journeyKicker">Từ nguyên liệu đến một di sản sống</span>
 <h2 data-i18n="story.journeyTitle">Hành trình Giao Duyên</h2>
 <p data-i18n="story.journeyIntro">
-        Bốn chặng gặp gỡ giữa biển cả, bàn tay làng nghề,
+        Bốn chặng gặp gỡ giữa biển cả, bàn tay làng nghề và
         tư duy thiết kế và đời sống đương đại
       </p>
 </div>
@@ -201,10 +185,10 @@ html[lang="en"] .story-hero .hero-content h1.fade-in-text {
 </div>
 <div class="journey-card">
 <span class="journey-label" data-i18n="story.step1Label">Khởi nguồn</span>
-<h3 data-i18n="story.step1Title">Biển</h3>
+<h3 data-i18n="story.step1Title">Biển và Rừng</h3>
 <p data-i18n="story.step1Text">
-            Những lớp vỏ trai âm thầm lưu giữ ánh sáng đại dương,
-            hình thành sắc xà cừ tự nhiên và độc bản.
+            Xà cừ mang sắc màu của biển cả, gỗ quý lưu giữ dấu ấn của đại ngàn; 
+            hai chất liệu đến từ hai miền thiên nhiên cùng hòa quyện để tạo nên vẻ đẹp độc bản của nghệ thuật khảm trai.
           </p>
 </div>
 </article>
